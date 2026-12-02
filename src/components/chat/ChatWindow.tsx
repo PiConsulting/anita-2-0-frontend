@@ -27,7 +27,7 @@ const ChatWindow: React.FC<ChatWindowProps> = ({ messages, isLoading }) => {
                         <div className="relative mb-8">
                             <div className="w-16 h-16 bg-[var(--surface-accent-soft)] rounded-2xl transform -rotate-6 absolute -inset-1 opacity-80"></div>
                             <img
-                                src="/Banco_Agrario_de_Colombia_logo_2.png"
+                                src="./Banco_Agrario_de_Colombia_logo_2.png"
                                 alt="Banco Agrario de Colombia"
                                 className="w-16 h-16 rounded-2xl object-contain bg-[var(--surface-base)] border border-[var(--border-strong)] shadow-[0_10px_24px_rgba(65,143,222,0.22)] p-1 relative z-10"
                             />

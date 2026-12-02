@@ -536,7 +536,7 @@ function App() {
       <header className="flex items-center justify-between px-4 md:px-8 py-4 md:py-5 sticky top-0 z-10 bg-[var(--surface-elevated)]/90 backdrop-blur-md border-b border-[var(--border-soft)] shadow-[0_8px_30px_rgba(65,143,222,0.12)] dark:shadow-none">
         <div className="flex items-center gap-3 text-[var(--text-primary)]">
           <img
-            src="/Banco_Agrario_de_Colombia_logo.png"
+            src="./Banco_Agrario_de_Colombia_logo.png"
             alt="Banco Agrario de Colombia"
             className="h-[45px] w-auto max-w-[180px] md:max-w-[230px] object-contain"
           />
