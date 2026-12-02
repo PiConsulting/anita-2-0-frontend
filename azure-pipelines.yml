@@ -10,7 +10,7 @@ resources:
 
 variables:
   # Container registry service connection established during pipeline creation
-  dockerRegistryServiceConnection: '640e351c-62d9-46d3-8e3b-08829312457d'
+  dockerRegistryServiceConnection: 'aabb4e5d-ca8d-48f9-9f48-3a705221ab1a'
   imageRepository: 'anita-2-0-frontend'
   containerRegistry: 'crdevanita20eastus-gef0dfe9gvc9c6eh.azurecr.io'
   dockerfilePath: '$(Build.SourcesDirectory)/Dockerfile'
